@@ -1,0 +1,9 @@
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false # Don't register yourself
+    fetch-registry: false       # Don't try to find other registries
+  instance:
+    hostname: localhost

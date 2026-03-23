@@ -1,0 +1,14 @@
+server:
+  port: 8081  # Each service needs its own port
+
+spring:
+  application:
+    name: wallet-service # This is the "ID" Eureka will use
+  datasource:
+    url: jdbc:h2:mem:walletdb
+    driverClassName: org.h2.Driver
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/ # Point to your Registry

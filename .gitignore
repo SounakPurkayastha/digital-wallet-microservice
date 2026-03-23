@@ -1,0 +1,9 @@
+# Ignore JetBrains/IntelliJ personal settings
+.idea/
+
+# Ignore Maven build output
+target/
+
+# DO NOT ignore .mvn if you want the Maven Wrapper to work
+# However, if you want to ignore it, use:
+# .mvn/
